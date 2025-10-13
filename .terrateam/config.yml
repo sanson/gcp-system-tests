@@ -5,5 +5,3 @@ apply_requirements:
       enabled: true
 engine:
   name: tofu
-when_modified:
-  autoplan: false
